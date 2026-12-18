@@ -3,7 +3,7 @@
 Stand: Dezember 2026
 
 ## 1. Verantwortlicher
-[Name, Anschrift, E-Mail-Adresse – bitte ergänzen]
+[Torben K., Codebase-Torben, krabbe@duck.com
 
 ## 2. Grundsatz
 Die App „Lübeck Dashboard“ erhebt, speichert und übermittelt keine
